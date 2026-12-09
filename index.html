@@ -176,8 +176,8 @@
       }
     }
 
-  #court * {
-  #court, #court {
+  #court * { box-sizing: border-box; }
+  #court {
       margin: 0;
       padding: 0;
       background: var(--bg);
@@ -242,7 +242,7 @@
         align-items: start;
       }
     }
-  #court .col {
+  #court .col { min-width: 0; }
 
   #court .docket {
       background: var(--paper);
@@ -260,7 +260,7 @@
       gap: 6px;
     }
 
-  #court .field {
+  #court .field { margin-bottom: 14px; }
   #court .label {
       display: flex;
       justify-content: space-between;
@@ -325,7 +325,7 @@
       margin-top: 4px;
       transition: transform 0.08s ease;
     }
-  #court .judge-btn:active {
+  #court .judge-btn:active { transform: scale(0.98); }
 
     /* Verdict */
   #court .verdict-card {
@@ -429,7 +429,7 @@
       margin-bottom: 10px;
       transition: transform 0.08s ease;
     }
-  #court .save-img-btn:active {
+  #court .save-img-btn:active { transform: scale(0.98); }
 
   #court .action-row {
       display: flex;
@@ -476,7 +476,7 @@
       color: var(--ink);
       margin: 0 0 8px;
     }
-  #court .about p {
+  #court .about p { margin: 0 0 8px; }
   #court .about .fine {
       font-size: 12px;
       color: var(--ink-muted);
@@ -514,8 +514,8 @@
       }
     }
 
-  #calc * {
-  #calc, #calc {
+  #calc * { box-sizing: border-box; }
+  #calc {
       margin: 0;
       padding: 0;
       background: var(--bg);
@@ -577,7 +577,7 @@
         align-items: start;
       }
     }
-  #calc .col {
+  #calc .col { min-width: 0; }
 
   #calc .card {
       background: var(--surface);
@@ -769,7 +769,7 @@
       user-select: text;
       -webkit-user-select: text;
     }
-  #calc .share-box.open {
+  #calc .share-box.open { display: block; }
   #calc .btn {
       flex: 1;
       min-width: 130px;
